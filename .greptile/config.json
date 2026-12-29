@@ -1,0 +1,6 @@
+{
+  "autoReview": ["open"],
+  "triggerOnDrafts": false,
+  "effort": "auto",
+  "excludeAuthors": ["*[bot]", "dependabot"]
+}
